@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve campus basketball courts and facilities online.">
+    <title>Campus Courts | Facility Reservation</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="navbar">
+            <a href="#" class="logo">CC<span>.</span></a>
+            <p>CAMPUS COURTS & FACILITIES</p>
+            <a href="#reservation" class="nav-link">RESERVE NOW</a>
+        </nav>
+
+        <div class="hero-content">
+            <p class="eyebrow">YOUR CAMPUS. YOUR SPACE.</p>
+            <h1>BOOK YOUR<br><span>GAME TIME.</span></h1>
+            <p class="hero-description">
+                Reserve your favorite campus facilities with ease.
+                From basketball games to school activities, your space
+                is just one request away.
+            </p>
+            <a href="#reservation" class="gold-button">MAKE A RESERVATION ↗</a>
+        </div>
+
+        <div class="hero-decoration">COURTS / CAMPUS / COMMUNITY</div>
+    </header>
+
+    <main>
+        <section class="facility-section">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE OUR SPACES</p>
+                <h2>Facilities Available</h2>
+                <p>Choose a space that matches your activity.</p>
+            </div>
+
+            <div class="facility-grid">
+                <article class="facility-card">
+                    <div class="facility-icon"></div>
+                    <h3>Basketball Court</h3>
+                    <p>For basketball games, practices, and sports events.</p>
+                    <span>SPORTS FACILITY</span>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-icon"></div>
+                    <h3>School Auditorium</h3>
+                    <p>For seminars, presentations, and campus programs.</p>
+                    <span>EVENT FACILITY</span>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-icon"></div>
+                    <h3>Conference Room</h3>
+                    <p>For meetings, group discussions, and planning.</p>
+                    <span>MEETING FACILITY</span>
+                </article>
+
+                <article class="facility-card">
+                    <div class="facility-icon"></div>
+                    <h3>Activity Hall</h3>
+                    <p>For student organization activities and workshops.</p>
+                    <span>STUDENT FACILITY</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="reservation-section" id="reservation">
+            <div class="form-intro">
+                <p class="eyebrow">BOOK YOUR CAMPUS SPACE</p>
+                <h2>Reservation<br>Request Form<span>.</span></h2>
+                <p>
+                    Fill in the required details below to request
+                    your preferred campus facility.
+                </p>
+
+                <div class="info-card">
+                    <strong>BEFORE YOU RESERVE</strong>
+                    <ul>
+                        <li>Use your valid student or faculty ID.</li>
+                        <li>Submit at least 1 participant.</li>
+                        <li>Reservations are limited to 3 hours.</li>
+                        <li>Requests are subject to campus approval.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <div class="form-title">
+                    <span>01 / RESERVATION DETAILS</span>
+                    <h3>Complete Your Request</h3>
+                </div>
+
+                <form id="reservationForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required
+                            minlength="2"
+                        >
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="userId">Student / Faculty ID *</label>
+                            <input
+                                type="text"
+                                id="userId"
+                                name="userId"
+                                placeholder="e.g. 2026-001"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="name@email.com"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="facility">Select Facility *</label>
+                        <select id="facility" name="facility" required>
+                            <option value="">Choose a facility</option>
+                            <option value="Basketball Court">Basketball Court</option>
+                            <option value="School Auditorium">School Auditorium</option>
+                            <option value="Conference Room">Conference Room</option>
+                            <option value="Activity Hall">Activity Hall</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Reservation Date *</label>
+                            <input
+                                type="date"
+                                id="date"
+                                name="date"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Starting Time *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select time</option>
+                                <option value="8:00 AM">8:00 AM</option>
+                                <option value="9:00 AM">9:00 AM</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="1:00 PM">1:00 PM</option>
+                                <option value="2:00 PM">2:00 PM</option>
+                                <option value="3:00 PM">3:00 PM</option>
+                                <option value="4:00 PM">4:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="duration">Duration *</label>
+                            <select id="duration" name="duration" required>
+                                <option value="">Select duration</option>
+                                <option value="1 hour">1 hour</option>
+                                <option value="2 hours">2 hours</option>
+                                <option value="3 hours">3 hours</option>
+                                <option value="4 hours">4 hours</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="participants">Participants *</label>
+                            <input
+                                type="number"
+                                id="participants"
+                                name="participants"
+                                placeholder="Number of people"
+                                min="1"
+                                max="30"
+                                required
+                            >
+                            <small>Maximum of 30 participants per request.</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="purpose">Purpose of Reservation *</label>
+                        <textarea
+                            id="purpose"
+                            name="purpose"
+                            rows="3"
+                            placeholder="Tell us what you will use the facility for..."
+                            required
+                            minlength="5"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="radio-label">I agree to follow campus facility rules. *</label>
+                        <label class="agreement">
+                            <input type="checkbox" id="agreement" required>
+                            I understand that my reservation is subject to approval.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        SUBMIT RESERVATION REQUEST →
+                    </button>
+
+                    <p class="form-note">
+                        * Required fields. Please review your information before submitting.
+                    </p>
+                </form>
+
+                <div id="feedback" role="status" aria-live="polite" hidden></div>
+            </div>
+        </section>
+
+        <section class="steps-section">
+            <p class="eyebrow">SIMPLE AND EASY</p>
+            <h2>How It Works</h2>
+
+            <div class="steps-grid">
+                <div class="step">
+                    <span>01</span>
+                    <h3>Choose</h3>
+                    <p>Select the facility you want to reserve.</p>
+                </div>
+                <div class="step">
+                    <span>02</span>
+                    <h3>Submit</h3>
+                    <p>Complete the form with your reservation details.</p>
+                </div>
+                <div class="step">
+                    <span>03</span>
+                    <h3>Confirm</h3>
+                    <p>Review your request confirmation and await approval.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">CC<span>.</span></a>
+        <p>© 2026 Campus Courts & Facilities Reservation System</p>
+        <p>MADE FOR CAMPUS COMMUNITY.</p>
+    </footer>
+
+</body>
+</html>
